@@ -1,0 +1,2 @@
+export const site={name:"Piccobello Gebäudereinigung Plus",tel:"+491747274773",telShown:"0174 7274773",mail:"Piccobello24uhr@yahoo.com",street:"Hugo-Junkers-Straße 30",city:"50739 Köln-Niehl",url:new URL("https://piccobellogebäudereinigungplus.de").origin};
+export const slugs=["office","commercial","residential","building","staircase","deep","windows","floor","construction","maintenance","hospitality","moving"];

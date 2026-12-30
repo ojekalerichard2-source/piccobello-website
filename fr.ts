@@ -1,0 +1,20 @@
+import type {Dict} from "./de";
+const t:Dict={label:"Français",title:"Nettoyage de bâtiments à Cologne",desc:"Nettoyage de bureaux, cages d’escalier, vitres et grand nettoyage à Cologne. Demandez un devis.",
+hero:"Une propreté sur laquelle compter",intro:"Nous nettoyons bureaux, locaux commerciaux et immeubles à Cologne, avec soin, fiabilité et selon vos consignes.",
+home:"Accueil",services:"Services",contact:"Contact",quote:"Demander un devis",call:"Appeler",
+why:"Pourquoi nous",whyList:["Accords clairs","Travail soigné","Horaires flexibles"],
+process:"Notre méthode",steps:["Envoyer la demande","Préciser vos besoins","Recevoir le devis","Nettoyage"],
+reviews:"Avis clients",noReviews:"Les avis authentiques de nos clients apparaîtront ici.",
+faq:"Questions fréquentes",faqs:[["Ma demande vaut-elle réservation ?","Non. Un rendez-vous n’est valable qu’après notre confirmation."],["Quel est le prix ?","Il dépend de la surface, du travail et de la fréquence."]],
+names:["Nettoyage de bureaux","Nettoyage commercial","Nettoyage résidentiel","Nettoyage d’immeubles","Nettoyage d’escaliers","Grand nettoyage","Nettoyage de vitres","Nettoyage des sols","Nettoyage après travaux","Entretien régulier","Restaurants et hôtels","Nettoyage de déménagement"],
+texts:["Postes, cuisines et sanitaires soignés.","Des surfaces commerciales propres.","Un entretien soigné de votre logement.","Entretien des immeubles et parties communes.","Marches, rampes et entrées propres.","Nettoyage intensif des fortes salissures.","Vitres sans traces.","Un entretien adapté à chaque sol.","Élimination des poussières et résidus de chantier.","Un nettoyage à intervalles réguliers.","Hygiène des salles et des cuisines.","Un logement propre pour l’état des lieux."],
+benefits:["Adapté à vos besoins","Accords clairs","Exécution soignée"],
+fields:["Nom","E-mail","Téléphone","Lieu","Type de nettoyage","Type de bien","Surface approximative (m²)","Date souhaitée","Fréquence","Informations complémentaires"],
+freq:["Une fois","Chaque semaine","Chaque mois"],send:"Préparer l’e-mail",
+sent:"Votre messagerie devrait s’ouvrir. La demande nous parvient après envoi et ne vaut pas réservation.",
+required:"Veuillez remplir ce champ.",badEmail:"Veuillez saisir une adresse e-mail valide.",
+hours:"Horaires : [à compléter]",map:"Google Maps : [emplacement]",
+impressum:"Mentions légales",privacy:"Confidentialité",cookies:"Politique de cookies",terms:"Conditions générales",
+todo:"À compléter par le propriétaire avant publication : forme juridique, représentant, registre, fiscalité et texte juridique vérifié.",
+cookieText:"Nous enregistrons uniquement votre langue dans un cookie nécessaire. Aucun suivi.",ok:"D’accord",search:"Rechercher une langue",offer:"Voir en français"};
+export default t;

@@ -1,0 +1,8 @@
+@import "tailwindcss";
+html{scroll-behavior:smooth}
+body{color:#0a2540;font-family:system-ui,sans-serif}
+.btn{display:inline-block;background:#07518A;color:#fff;padding:.8rem 1.4rem;border-radius:.3rem;text-align:center}
+.field{display:block;width:100%;border:1px solid #9db4c8;border-radius:.3rem;padding:.6rem}
+.wrap{max-width:68rem;margin:auto;padding:3rem 1.25rem}
+h1{font-size:clamp(2.2rem,6vw,4rem);font-weight:800;line-height:1.1}
+h2{font-size:1.7rem;font-weight:700;margin-bottom:1.2rem}
